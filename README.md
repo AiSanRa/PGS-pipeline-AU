@@ -122,6 +122,8 @@ The AU library contains a workbook named `Sumstats_PGS_iPSYCH_documentation.xlsx
 2. In `04_PGS`, assign a unique `PGS_code` to that `Trait_code` and set `PGS_method` to `LDpred2-auto` (the spelling `Ldpred2-auto` is also accepted).
 3. Confirm that there is **one selected LDpred2-auto PGS entry per input GWAS**, with no duplicate filenames or PGS identifiers. The source filename must match its workbook entry exactly.
 
+Complete the 02_Sumstats sheet as thoroughly as possible to help other researchers identify your GWAS and determine whether the resulting PGS is suitable for their analyses.
+
 The matching process is:
 
 ```text
